@@ -1,27 +1,8 @@
-// import axios from "axios";
-
-// const api = axios.create({
-//   baseURL: "http://localhost:3001/api"   // ✅ FIXED
-// });
-
-// api.interceptors.request.use((req) => {
-//   const token = localStorage.getItem("token");
-
-//   if (token) {
-//     req.headers.authorization = `Bearer ${token}`;  // ✅ FIXED
-//   }
-
-//   return req;
-// });
-
-// export default api;
-
-
 
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost:3001/api",
+  baseURL: "https://saas-dashboard-backend-uzm3.onrender.com/api",
 });
 
 api.interceptors.request.use((req) => {

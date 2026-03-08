@@ -1,31 +1,3 @@
-// import { useNavigate } from "react-router-dom";
-
-// export default function Support() {
-//   const navigate = useNavigate();
-
-//   return (
-//     <div style={styles.container}>
-//       <h2 style={styles.heading}>Support</h2>
-
-//       <div style={styles.card}>
-//         <p><b>Email:</b> ashishvalvi99@gmail.com</p>
-//         <p><b>phone:</b> 9604375896</p>
-//         <p><b>Response Time:</b> Within 6 hours</p>
-
-//         <button
-//           onClick={() => navigate("/dashboard")}
-//           style={styles.backBtn}
-//         >
-//           ← Back to Dashboard
-//         </button>
-//       </div>
-//     </div>
-//   );
-// }
-
-
-
-
 
 
 import { useNavigate } from "react-router-dom";
